@@ -1,5 +1,7 @@
 Project user roles extension version 0.2 
 
+NOT AN OFFICIAL PARATEXT 10 EXTENSION
+
 # project-user-roles
 
 Shows user roles and permissions for a Paratext 10 project, read from that project's
